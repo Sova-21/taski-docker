@@ -14,7 +14,7 @@ ALLOWED_HOSTS = [
     '123.123.123.123',
     'sova.serveblog.net',
     '51.250.94.177'
-    ]
+]
 
 
 # Application definition
